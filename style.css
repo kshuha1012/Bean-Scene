@@ -1,0 +1,507 @@
+body {
+    width: 1368px;
+    margin: 0 auto;
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+
+.clicker-script-regular {
+    font-family: "Clicker Script", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.playfair-display {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#home-section {
+    background-image: url('./img/coffee_image.png');
+    background-repeat: no-repeat;
+    padding-left: 2.5rem;
+    height: 768px;
+    width: 100%;
+}
+
+nav {
+    padding-top: 1.5rem;
+    padding-right: 4rem;
+    padding-left: 2rem;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+}
+.nav-logo h6 {
+    font-size: 35px;
+    margin: 0;
+    font-weight: 100;
+}
+.nav-links {
+    display: flex;
+    gap: 4rem;
+    font-size: 14px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+.nav-sign {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+.nav-sign a {
+    color:white;
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    border-radius: 24px ;
+    background-color: #F9C06A;
+    padding: 1rem;
+    color: black;
+}
+
+.home-left {
+    padding: 2rem;
+    padding-top: 4rem;
+    color: white;
+    width: 530px;
+    font-size: 22px;
+}
+
+h1 {
+    font-size: 220px;
+    margin: 0;
+    font-weight: 100;
+}
+
+.main {
+    display: flex;
+    padding-top: 82px;
+    gap: 40px;
+    margin-inline: 93px;
+}
+.main-text {
+    margin-top: 30px;
+    padding-right: 115px;
+}
+.main-text p {
+    width: 585px;
+    font-size: 20px;
+    font-family: 'Playfair Display';
+    color:  #707070;
+}
+.main-text h2 {
+    font-size: 54px;
+    font-family: 'Playfair Display';
+    line-height: 71.98px;
+    color:  #603809;
+}
+
+#img-1 {
+    position: relative;
+    bottom: 100px;
+    right: 850px;
+}
+
+.card h2 {
+    margin-bottom: -15px;
+    margin-top: -130px;
+    font-size: 54px;
+    font-family: 'Playfair Display';
+    color:  #603809;
+    line-height: 71.98px;
+    text-align: center;
+}
+.card {
+    width: 1180px;
+    height: 542px;
+    position: relative;
+    left: 93px;
+    right: 93px;
+}
+.p-card {
+    margin: 40px;
+    font-size: 20px;
+    font-family: 'Playfair Display';
+    color:  #707070;
+    position: relative;
+    text-align: center;
+}
+.cards-coffee {
+    display:flex;
+    gap: 20px;
+    text-align: center;
+    font-family: 'Playfair Display';
+}
+.cards-coffee h3 {
+    color: #f7b367;
+    font-size: 22px;
+    line-height: 29.33px;
+}
+.cards-coffee p {
+    margin-top: -10px;
+}
+
+.kapuchino {
+    background-color: #faecd7b7;
+    border: #f7b367 solid 1px;
+}
+.latte {
+    background-color: #faecd7b7;
+    border: #f7b367 solid 1px;
+}
+.moxito {
+    background-color: #faecd7b7;
+    border: #f7b367 solid 1px;
+}
+.expres {
+    background-color: #faecd7b7;
+    border: #f7b367 solid 1px;
+}
+
+.p-narx {
+    margin: 0;
+    color: #f7b367;
+    font-size: 20px;
+    font-family: 'Playfair Display';
+}
+
+.cards-coffee button {
+    font-family: 'Playfair Display';
+    font-size: 16px;
+    line-height: 21px;
+    position: relative;
+    top: 25px;
+    color: black;
+}
+
+#img-2 {
+    position: relative;
+    left: 920px;
+}
+
+.action {
+    font-family: 'Playfair Display';
+    position: relative;
+    text-align: center;
+    width: 1180px;
+    height: 542px;
+    top: 82px;
+    left: 89px;
+}
+.action p {
+    color:  #707070;
+    font-weight: 400;
+    line-height: 34px;
+    text-align: center;
+    font-size: 20px;
+}
+.action h2 {
+    font-size: 54px;
+    color:  #603809;
+    line-height: 71.98px;
+    text-align: center;
+}
+.action h3 {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 39.99px;
+    text-align: center;
+    color: #603809;
+}
+.action button {
+    position: relative;
+}
+.paragraph {
+    margin-top: -30px;
+    margin-bottom: 30px;
+}
+.paragraph-2 {
+    margin-top: 30px;
+    margin-bottom: -30px;
+}
+
+.title {
+    display: flex;
+    gap: 20px;
+}
+.title h3 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 37.32px;
+    color: #603809;
+    text-align: center;
+}
+.title p {
+    font-weight: 400;
+    line-height: 26.66px;
+    font-size: 21px;
+    text-align: center;
+}
+
+.inside-title {
+    width: 280px;
+    height: 284px;
+    padding-top: 45px;
+    text-align: center;
+    background-color: #e0cfba62;
+    border: #f9c06a solid 1px;
+}
+.inside-title:hover {
+    background-color: #ffeed8;
+    transition: 500ms;
+}
+
+.article {
+    font-family: 'Playfair Display';
+    background-image: url('./img/Group\ 36.png');
+    background-repeat: no-repeat;
+    margin-top: 170px;
+    width: 1366.92px;
+    height: 580px;
+    position: relative;
+    top: 112px;
+}
+.article h2 {
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 71.98px;
+    color: #ffffff;
+    position: relative;
+    z-index: +1;
+    position: relative;
+    bottom: 480px;
+    left: 93.06px;
+}
+.article p {
+    margin-top: 65px;
+    margin-bottom: 25px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 34px;
+    color: #ffffff;
+    position: relative;
+    bottom: 520px;
+    left: 93.06px;
+}
+.article button {
+    position: relative;
+    bottom: 520px;
+    left: 93.06px;
+}
+
+#img-4 {
+    position:relative;
+    top: 2px;
+    left: 510.56px;
+}
+#img-3 {
+    z-index: +1;
+    position: relative;
+    left: 900px;
+}
+
+.aside {
+    position: relative;
+    top: 130px;
+    font-family: 'Playfair Display';
+}
+.aside h2 {
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 71.98px;
+    color: #603809;
+    text-align: center;
+}
+.aside p {
+    font-weight: 400;
+    line-height: 34px;
+    font-size: 20px;
+    color: #707070;
+    text-align: center;
+}
+.aside h3 {
+    text-align: center;
+    position: relative;
+    top: 130px;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 42.66px;
+    color: #603809;
+}
+
+.next-side {
+    background-color: #fcead4bb;
+    height: 524px;
+    position: relative;
+    border: #f7b367 solid 1px;
+}
+.next-side p {
+    position: relative;
+    top: 140px;
+}
+
+.manager p {
+    margin-bottom: 80px;
+    margin-top: -40px;
+}
+
+#img-5 {
+    position: relative;
+    top: 120px;
+    left: 29px;
+    z-index: +1;
+}
+#img-6 {
+    position: relative;
+    left: 1050px;
+    bottom: 470px;
+}
+#img-7 {
+    position: relative;
+    bottom: 300px;
+    right: 430px;
+}
+#img-8 {
+    position: relative;
+    bottom: 300px;
+    left: 830px;
+}
+#img-9 {
+    position: relative;
+    bottom: 70px;
+    right: 800px;
+}
+#img-10 {
+    position: relative;
+    right: 370px;
+    bottom: 35px;
+}
+
+.subscribe {
+    position: relative;
+    top: 252px;
+    text-align: center;
+    font-family: 'Playfair Display';
+    background-image: url('./img/Group\ 46.png');
+    background-repeat: no-repeat;
+    width: 1366px;
+    height: 374px;
+    z-index: -1;
+}
+.subscribe h2 {
+    color: #ffffff;
+    font-weight: 700;
+    line-height: 71.98px;
+    font-size: 54px;
+}
+.subscribe p {
+    color: #ffffff;
+    margin-top: -25px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 34px;
+    text-align: center;
+}
+
+input {
+    font-family: "Playfair Display";
+    font-size: 20px;
+    font-weight: 400;
+    padding-left: 30px;
+}
+
+.click {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.click input {
+    border: none;
+    width: 500px;
+    height: 66px;
+}
+.click button {
+    z-index: +1;
+    position: relative;
+    width: 140px;
+    left: 0;
+    right: 80px;
+}
+
+.enter {
+    position: relative;
+    top: 120px;
+}
+
+.subscribe-button {
+    border-radius: 0;
+    font-family: "Playfair Display";
+    font-size: 20px;
+    font-weight: 400;
+    color: #603809;
+}
+
+#coffee-1 {
+    position: relative;
+    top: 45px;
+}
+#coffee-2 {
+    position: relative;
+    top: 45px;
+    left: 780px;
+}
+
+.footer {
+    background-image: url('./img/Group\ 61.jpg');
+    width: 1366px;
+    height: 492px;
+    position: relative;
+    bottom: 110px;
+    z-index: -4;
+    display: flex;
+    color: #ffffff;
+    font-family: 'Playfair Display';
+    gap: 66px;
+}
+.first {
+    position: relative;
+    top: 145px;
+    left: 93px;
+}
+.first p {
+    font-weight: 400;
+    line-height: 30px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.second {
+    position: relative;
+    left: 200px;
+    top: 120px;
+    line-height: 40px;
+}
+
+.first h1 {
+    font-size: 64px;
+}
+.icon {
+    width: 156px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.second-th {
+    position: relative;
+    left: 200px;
+    top: 120px;
+    line-height: 38px;
+}
